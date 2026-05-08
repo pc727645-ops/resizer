@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickCompress | Compress, Resize, and Convert JPG, PNG, JPEG, WebP</title>
+  <meta
+    name="description"
+    content="Compress, resize, and convert images online for free. Reduce JPG, JPEG, PNG, and WebP files by KB or MB, preview before download, and process everything in your browser."
+  >
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css?v=20260411f">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">QuickCompress</a>
+      <nav class="nav">
+        <a href="#tool">Tool</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="tool-section">
+      <div class="container tool-layout">
+        <div class="tool-shell" id="tool">
+          <div class="eyebrow">Private browser-based image studio</div>
+          <h1>Compress, resize, convert, and preview images in one place.</h1>
+          <p class="hero-text">
+            Built for forms, websites, WhatsApp, and fast publishing. Process JPG, JPEG, PNG, and
+            WebP directly in your browser without uploading to a server.
+          </p>
+
+          <div class="trust-list">
+            <div class="trust-item">No upload to server</div>
+            <div class="trust-item">KB and MB targeting</div>
+            <div class="trust-item">Preview before download</div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-topbar">
+              <div>
+                <p class="card-label">Free Tool</p>
+                <h2>Image Compressor, Resizer, and Converter</h2>
+              </div>
+              <div class="format-badges">
+                <span>JPG</span>
+                <span>JPEG</span>
+                <span>PNG</span>
+                <span>WebP</span>
+              </div>
+            </div>
+
+            <p class="card-text">
+              Upload an image, inspect the original details, set your target size, choose the
+              output format, and preview the result before downloading.
+            </p>
+
+            <div class="ad-banner" aria-label="Advertisement placeholder">
+              <span>Ad Space</span>
+              <p>Replace this block with your AdSense or other ad network code.</p>
+            </div>
+
+            <input
+              class="file-input"
+              type="file"
+              id="upload"
+              multiple
+              accept="image/png,image/jpeg,image/webp"
+            >
+            <label class="upload-label" id="dropZone" for="upload">
+              <span class="upload-title">Choose an image</span>
+              <span class="upload-subtitle">Drag and drop up to 5 files here, or click to browse. JPG, JPEG, PNG, and WebP supported.</span>
+            </label>
+
+            <div class="batch-bar">
+              <div class="batch-summary" id="batchSummary">No images selected</div>
+              <div class="batch-nav" id="batchNav" hidden>
+                <button class="nav-btn" id="prevFileBtn" type="button">Previous</button>
+                <div class="slide-indicator" id="slideIndicator">File 1 of 1</div>
+                <button class="nav-btn" id="nextFileBtn" type="button">Next</button>
+              </div>
+            </div>
+
+            <p class="file-name" id="fileName">No active image selected</p>
+
+            <div class="preview-grid">
+              <section class="preview-card">
+                <div class="preview-head">
+                  <h3>Original Preview</h3>
+                  <span class="preview-tag" id="originalTag">Waiting</span>
+                </div>
+                <div class="preview-frame">
+                  <img id="originalPreview" alt="Original preview" hidden>
+                  <div class="preview-empty" id="originalEmpty">Upload an image to see preview and details.</div>
+                </div>
+                <div class="stats-grid">
+                  <div class="stat-box stat-box-wide">
+                    <span class="stat-label">File name</span>
+                    <strong id="originalName">-</strong>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-label">Format</span>
+                    <strong id="originalFormat">-</strong>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-label">Size</span>
+                    <strong id="originalSize">-</strong>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-label">Width</span>
+                    <strong id="originalWidth">-</strong>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-label">Height</span>
+                    <strong id="originalHeight">-</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="preview-card">
+                <div class="preview-head">
+                  <h3>Processed Preview</h3>
+                  <span class="preview-tag" id="processedTag">Not ready</span>
+                </div>
+                <div class="preview-frame">
+                  <img id="processedPreview" alt="Processed preview" hidden>
+                  <div class="preview-empty" id="processedEmpty">Process the image to see output preview.</div>
+                </div>
+                <div class="stats-grid">
+                  <div class="stat-box stat-box-wide">
+                    <span class="stat-label">File name</span>
+                    <strong id="processedName">-</strong>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-label">Format</span>
+                    <strong id="processedFormat">-</strong>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-label">Size</span>
+                    <strong id="processedSize">-</strong>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-label">Width</span>
+                    <strong id="processedWidth">-</strong>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-label">Height</span>
+                    <strong id="processedHeight">-</strong>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <section class="compare-panel" aria-label="Comparison summary">
+              <div class="compare-header">
+                <h3>Before vs After</h3>
+                <span class="compare-chip" id="compareChip">Waiting for output</span>
+              </div>
+              <div class="compare-stats">
+                <div class="compare-box">
+                  <span class="stat-label">Original size</span>
+                  <strong id="compareOriginalSize">-</strong>
+                </div>
+                <div class="compare-box">
+                  <span class="stat-label">Processed size</span>
+                  <strong id="compareProcessedSize">-</strong>
+                </div>
+                <div class="compare-box">
+                  <span class="stat-label">Size saved</span>
+                  <strong id="compareSaved">-</strong>
+                </div>
+                <div class="compare-box">
+                  <span class="stat-label">Output type</span>
+                  <strong id="compareFormat">-</strong>
+                </div>
+              </div>
+            </section>
+
+            <div class="controls controls-grid">
+              <label class="quality-control" for="targetSize">
+                <span>Target size</span>
+                <input id="targetSize" type="number" min="1" max="20480" step="1" value="500">
+              </label>
+
+              <label class="quality-control" for="sizeUnit">
+                <span>Size unit</span>
+                <select id="sizeUnit">
+                  <option value="kb" selected>KB</option>
+                  <option value="mb">MB</option>
+                </select>
+              </label>
+
+              <label class="quality-control" for="outputFormat">
+                <span>Output format</span>
+                <select id="outputFormat">
+                  <option value="original" selected>Keep original</option>
+                  <option value="image/jpeg">Convert to JPG / JPEG</option>
+                  <option value="image/png">Convert to PNG</option>
+                  <option value="image/webp">Convert to WebP</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="controls controls-grid controls-grid-secondary">
+              <label class="quality-control" for="widthInput">
+                <span>Width in pixels</span>
+                <input id="widthInput" type="number" min="1" step="1" placeholder="Keep original">
+              </label>
+
+              <label class="quality-control" for="heightInput">
+                <span>Height in pixels</span>
+                <input id="heightInput" type="number" min="1" step="1" placeholder="Keep original">
+              </label>
+            </div>
+
+            <p class="helper-text">
+              Leave width and height empty to keep original dimensions. Enter one value to keep
+              the aspect ratio automatically. JPG and WebP are best for smaller files. PNG is best
+              for graphics and transparency, but may not always hit very small targets.
+            </p>
+
+            <div class="action-row">
+              <button id="compressBtn" type="button">Process Current File</button>
+              <button id="processAllBtn" class="secondary-btn" type="button" hidden>Process All Files</button>
+              <button id="downloadAllBtn" class="secondary-btn" type="button" hidden>Download All</button>
+            </div>
+
+            <p class="status" id="info">Upload an image to see original details and preview.</p>
+            <a class="download-link" id="download" href="#">Download Image</a>
+
+            <div class="ad-banner ad-banner-secondary" aria-label="Advertisement placeholder">
+              <span>Ad Space</span>
+              <p>Good place for a second responsive ad below the result.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="sidebar-stack">
+          <div class="sidebar-card">
+            <h3>Made for high-intent search traffic</h3>
+            <p>
+              One strong utility page converts better than a generic homepage. This layout keeps
+              the tool first while still giving you structured ad placements.
+            </p>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Most useful formats now</h3>
+            <p>
+              JPG and WebP are the best general-purpose choices for smaller files. PNG matters for
+              transparency and graphic elements. Supporting all of them makes the tool stronger.
+            </p>
+          </div>
+
+          <div class="sidebar-card ad-sidebar" aria-label="Advertisement placeholder">
+            <span>Sidebar Ad</span>
+            <p>Use this area for a desktop vertical ad unit.</p>
+          </div>
+
+          <div class="sidebar-card donate-card">
+            <h3>Support QuickCompress</h3>
+            <p>
+              If this tool saves you time, you can support future improvements with a small
+              donation.
+            </p>
+            <a class="donate-link" href="./contact.html">Add your donation link tomorrow</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 QuickCompress. Fast image compression in your browser.</p>
+      <div class="footer-links">
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
+  <script src="./app.js?v=20260411f" defer></script>
+</body>
+</html>

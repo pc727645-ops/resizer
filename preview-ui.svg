@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="QuickCompress UI preview">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fbfdfc"/>
+      <stop offset="100%" stop-color="#e7f4ee"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f4faf7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="48" y="28" width="1184" height="664" rx="28" fill="#ffffff" stroke="#dbe9e2"/>
+
+  <text x="96" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#10221b">QuickCompress</text>
+  <text x="1010" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#4d665d">About</text>
+  <text x="1090" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#4d665d">Contact</text>
+  <text x="1185" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="20" text-anchor="end" fill="#4d665d">Privacy</text>
+
+  <rect x="96" y="126" width="820" height="520" rx="26" fill="url(#panel)" stroke="#dfece6"/>
+  <rect x="950" y="126" width="234" height="230" rx="24" fill="url(#panel)" stroke="#dfece6"/>
+  <rect x="950" y="378" width="234" height="120" rx="24" fill="url(#panel)" stroke="#dfece6"/>
+  <rect x="950" y="520" width="234" height="126" rx="24" fill="url(#panel)" stroke="#dfece6"/>
+
+  <text x="132" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#0c8b66">FREE TOOL</text>
+  <text x="132" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#10221b">Image Compressor, Resizer, and Converter</text>
+  <text x="132" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#546c63">Compress by KB or MB, compare before and after, then download one file</text>
+  <text x="132" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#546c63">or export a full ZIP batch directly in the browser.</text>
+
+  <rect x="132" y="324" width="748" height="104" rx="22" fill="#eff8f4" stroke="#8fd7bf" stroke-dasharray="8 8"/>
+  <text x="506" y="372" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#10221b">Choose an image or drag and drop up to 5 files</text>
+  <text x="506" y="404" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#4d665d">JPG, JPEG, PNG, and WebP supported</text>
+
+  <rect x="132" y="454" width="360" height="144" rx="18" fill="#ffffff" stroke="#dfe9e4"/>
+  <rect x="520" y="454" width="360" height="144" rx="18" fill="#ffffff" stroke="#dfe9e4"/>
+  <text x="156" y="486" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#10221b">Original Preview</text>
+  <text x="544" y="486" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#10221b">Processed Preview</text>
+  <rect x="156" y="506" width="122" height="74" rx="10" fill="#f4faf7" stroke="#d8e8e0"/>
+  <rect x="544" y="506" width="122" height="74" rx="10" fill="#f4faf7" stroke="#d8e8e0"/>
+  <text x="300" y="530" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#4d665d">File name</text>
+  <text x="300" y="558" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#4d665d">Size</text>
+  <text x="300" y="586" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#4d665d">Dimensions</text>
+  <text x="688" y="530" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#4d665d">Output type</text>
+  <text x="688" y="558" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#4d665d">Saved</text>
+  <text x="688" y="586" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#4d665d">Target hit / closest result</text>
+
+  <rect x="950" y="126" width="234" height="230" rx="24" fill="url(#panel)" stroke="#dfece6"/>
+  <text x="975" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#10221b">Sidebar</text>
+  <text x="975" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#546c63">Ad slot</text>
+  <text x="975" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#546c63">Batch tools</text>
+  <text x="975" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#546c63">Donation card</text>
+
+  <rect x="132" y="618" width="748" height="18" rx="9" fill="#16a173"/>
+  <text x="950" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#10221b">Before vs After</text>
+  <text x="950" y="458" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#546c63">Original size</text>
+  <text x="950" y="484" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#546c63">Processed size</text>
+  <text x="950" y="510" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#546c63">Size saved</text>
+
+  <text x="975" y="562" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#10221b">Support</text>
+  <text x="975" y="596" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#546c63">Donation link placeholder</text>
+  <text x="975" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#546c63">for future improvements</text>
+</svg>
